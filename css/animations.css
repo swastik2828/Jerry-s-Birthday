@@ -1,0 +1,109 @@
+/* ==========================================================================
+   ANIMATIONS & KEYFRAMES
+   ========================================================================== */
+
+/* --- Accessibility: prefers-reduced-motion --- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .glow-blob,
+  .cold-open-glow,
+  .scroll-hint-arrow,
+  .audio-bar,
+  #ambient-particles-canvas,
+  #confetti-canvas {
+    display: none !important;
+  }
+
+  .chapter-section {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .letter-paragraph {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* --- Common Keyframes --- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes floatSoft {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(255, 209, 102, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(255, 209, 102, 0.6);
+  }
+}
+
+@keyframes cursorBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Text reveal class */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.8s var(--ease-smooth), transform 0.8s var(--ease-smooth);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Photo reveal with mask */
+.mask-reveal {
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 0.9s var(--ease-smooth);
+}
+
+.mask-reveal.is-revealed {
+  clip-path: inset(0 0 0 0);
+}

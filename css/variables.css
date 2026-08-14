@@ -1,0 +1,139 @@
+/* ==========================================================================
+   DESIGN TOKENS & CSS CUSTOM PROPERTIES
+   "The Chapters of Us" — A Bright, Radiant & Magical Birthday World for Jerry (from Tom)
+   ========================================================================== */
+
+:root {
+  /* --- Typography --- */
+  --font-serif: 'Fraunces', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Fluid typography clamps */
+  --text-xs: clamp(0.72rem, 2.5vw, 0.82rem);
+  --text-sm: clamp(0.88rem, 3.2vw, 0.98rem);
+  --text-base: clamp(1.02rem, 3.8vw, 1.18rem);
+  --text-lg: clamp(1.22rem, 4.5vw, 1.45rem);
+  --text-xl: clamp(1.55rem, 5.8vw, 1.95rem);
+  --text-2xl: clamp(1.95rem, 7.2vw, 2.55rem);
+  --text-3xl: clamp(2.4rem, 9.2vw, 3.4rem);
+  --text-hero: clamp(3rem, 12vw, 4.8rem);
+
+  /* --- Text Colors (Crisp, high-contrast, deep berry & plum) --- */
+  --text-primary: #280C33;
+  --text-secondary: #58265E;
+  --text-muted: #7E4B7E;
+  --text-faint: rgba(126, 75, 126, 0.5);
+  --text-light: #FFFFFF;
+  --overlay-scrim: rgba(255, 255, 255, 0.75);
+  --overlay-scrim-heavy: rgba(255, 255, 255, 0.92);
+
+  /* --- Global Glow & Glassmorphism (Bright, frosted, iridescent) --- */
+  --glow-blur: 80px;
+  --glass-bg: rgba(255, 255, 255, 0.82);
+  --glass-bg-hover: rgba(255, 255, 255, 0.95);
+  --glass-border: rgba(255, 255, 255, 0.9);
+  --glass-highlight: rgba(255, 255, 255, 0.6);
+  --glass-shadow: 0 14px 40px -10px rgba(255, 107, 139, 0.22), 0 4px 14px rgba(0, 0, 0, 0.04);
+  --card-shadow: 0 16px 45px -12px rgba(255, 94, 126, 0.25), 0 2px 10px rgba(0, 0, 0, 0.03);
+
+  /* --- Radii & Spacing --- */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 20px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+
+  /* --- Transitions & Timing Functions --- */
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+  --duration-fast: 220ms;
+  --duration-normal: 400ms;
+  --duration-slow: 800ms;
+  --duration-cinematic: 1200ms;
+
+  /* --- Chapter Specific Theme Tokens (Bright, Radiant, Feminine) --- */
+  --current-bg-base: #FFF0F5;
+  --current-bg-secondary: #FFE4EC;
+  --current-accent: #FF3366;
+  --current-accent-glow: rgba(255, 51, 102, 0.25);
+
+  /* Cold Open */
+  --ch-cold-bg: #FFF0F5;
+  --ch-cold-accent: #FF386C;
+  --ch-cold-glow: rgba(255, 56, 108, 0.28);
+
+  /* Chapter 1 — Reveal (Sunrise Strawberry & Peach) */
+  --ch1-bg-start: #FFF5F2;
+  --ch1-bg-end: #FFE5EE;
+  --ch1-accent: #FF2E74;
+  --ch1-glow: rgba(255, 46, 116, 0.3);
+
+  /* Chapter 2 — Her (Raspberry Blossom & Rose Quartz) */
+  --ch2-bg-start: #FFF0F6;
+  --ch2-bg-end: #FFDDF0;
+  --ch2-accent: #FF1E6A;
+  --ch2-glow: rgba(255, 30, 106, 0.32);
+
+  /* Chapter 3 — Us (Electric Lilac & Honey Amber) */
+  --ch3-bg: #F8F1FF;
+  --ch3-accent: #8A3FFC;
+  --ch3-glow: rgba(138, 63, 252, 0.28);
+
+  /* Chapter 4 — Memories (Golden Champagne & Mint Cream) */
+  --ch4-bg-1: #FFF8F0;
+  --ch4-bg-2: #FFF1E6;
+  --ch4-bg-3: #FDE8E9;
+  --ch4-accent-amber: #FF7B00;
+  --ch4-accent-teal: #00B4D8;
+  --ch4-glow-amber: rgba(255, 123, 0, 0.25);
+  --ch4-glow-teal: rgba(0, 180, 216, 0.25);
+
+  /* Chapter 5 — Her New Chapter (Heavenly Lavender Starlight) */
+  --ch5-bg-start: #FAF0FF;
+  --ch5-bg-end: #F2DEFF;
+  --ch5-accent: #C71585;
+  --ch5-glow: rgba(199, 21, 133, 0.28);
+
+  /* Chapter 6 — The Letter (Warm Ivory Parchment & Rosé Gold) */
+  --ch6-bg: #FFFDF8;
+  --ch6-accent: #C2185B;
+  --ch6-glow: rgba(194, 24, 91, 0.22);
+
+  /* Chapter 7 — Future (Mint Pistachio & Sunny Coral) */
+  --ch7-bg-start: #F0FFF9;
+  --ch7-bg-end: #E2FBF0;
+  --ch7-accent-teal: #00BFA5;
+  --ch7-accent-gold: #FF9E00;
+  --ch7-glow-teal: rgba(0, 191, 165, 0.25);
+  --ch7-glow-gold: rgba(255, 158, 0, 0.25);
+
+  /* Chapter 8 — The Reveal (Celebration Confetti Bloom) */
+  --ch8-bg-start: #FFF0F6;
+  --ch8-bg-mid: #FFE0ED;
+  --ch8-bg-end: #FFD4E5;
+  --ch8-accent-gold: #FF9E00;
+  --ch8-accent-rose: #FF1493;
+  --ch8-accent-teal: #00B4D8;
+  --ch8-glow: rgba(255, 20, 147, 0.35);
+
+  /* Closing Scene */
+  --ch-close-bg: #FFF4F8;
+  --ch-close-accent: #FF3366;
+
+  /* Five-color Vibrant Confetti Palette */
+  --confetti-1: #FF2E93; /* Bright Hot Pink */
+  --confetti-2: #FF9E00; /* Sunshine Amber Gold */
+  --confetti-3: #00F5D4; /* Electric Seafoam Mint */
+  --confetti-4: #9B5DE5; /* Royal Pastel Lilac */
+  --confetti-5: #FF5E62; /* Coral Sunset */
+}

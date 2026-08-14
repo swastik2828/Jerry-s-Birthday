@@ -1,0 +1,78 @@
+/* ==========================================================================
+   RESPONSIVE & MOBILE POLISH
+   ========================================================================== */
+
+/* Very small mobile screens (iPhone SE, small Androids <= 360px) */
+@media (max-width: 360px) {
+  :root {
+    --space-md: 14px;
+    --space-lg: 24px;
+    --space-xl: 36px;
+  }
+
+  .her-polaroid-card {
+    min-height: 440px;
+  }
+
+  .polaroid-photo-frame {
+    height: 250px;
+  }
+
+  .memory-film-card {
+    flex: 0 0 85vw;
+    height: 390px;
+  }
+
+  .wow-sticky-stage {
+    max-width: 300px;
+    height: 380px;
+  }
+
+  .wow-photo-canvas-frame {
+    width: 250px;
+    height: 320px;
+  }
+
+  .birthday-hero-frame {
+    width: 240px;
+    height: 300px;
+  }
+}
+
+/* Desktop preview mode (stage framing with dreamy pastel background) */
+@media (min-width: 768px) {
+  body {
+    background: radial-gradient(ellipse at top, #FFE5EC 0%, #FFF0F5 45%, #F5E8FF 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #app {
+    background: transparent;
+    padding: 24px 0;
+  }
+
+  .experience-container {
+    border-radius: 36px;
+    border: 8px solid #FFFFFF;
+    overflow: hidden;
+    height: calc(100vh - 48px);
+    max-height: 920px;
+    box-shadow: 0 25px 80px rgba(255, 51, 102, 0.18), 0 0 0 1px rgba(255, 200, 220, 0.5);
+  }
+
+  .scroll-flow {
+    height: 100%;
+  }
+
+  .audio-toggle-btn {
+    top: 36px;
+    right: calc(50% - 220px);
+  }
+
+  .progress-dock {
+    bottom: 36px;
+  }
+}
